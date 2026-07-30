@@ -1,0 +1,21 @@
+seasons:
+  - season: 1
+    episodes:
+      - title: "Introduction to Quantum Mechanics"
+        date: "2024-01-15"
+        description: "We explore the fundamentals of quantum mechanics and wave-particle duality."
+        image: "https://anchor.fm/s/68b298d8/podcast/rss/image.jpg"
+        links:
+          spotify: "https://open.spotify.com/episode/..."
+          apple: "https://podcasts.apple.com/podcast/..."
+          youtube: "https://youtube.com/watch?v=..."
+          deezer: "https://deezer.com/episode/..."
+          pocketcasts: "https://pocketcasts.com/..."
+      
+      - title: "The Double Slit Experiment"
+        date: "2024-01-22"
+        description: "Breaking down one of physics' most mind-bending experiments."
+        image: "https://anchor.fm/s/68b298d8/podcast/rss/image.jpg"
+        links:
+          spotify: "https://open.spotify.com/episode/..."
+          apple: "https://podcasts.apple.com/podcast/..."

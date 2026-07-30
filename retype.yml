@@ -1,0 +1,68 @@
+input: .
+output: .retype
+
+url: docs.example.com # Use your website address here
+
+start:
+  # Uncomment the next line to try Retype Pro features
+  # pro: true
+
+serve:
+  watch:
+    polling: true
+
+branding:
+  title: PC @ NDS
+  label: Sites des cours de M Zayyani
+
+links:
+  - text: Actu
+    icon: home-fill
+    link: /blog/
+  - text: Physics Bytes
+    icon: lucide-mic
+    target: _blank
+    link: /podcast.md  
+  - text: Progression Terminale
+    icon: calendar
+    link: /progT.md
+  - text: Progression Seconde
+    icon: calendar
+    link: /prog2.md
+  - text: Python
+    icon: terminal
+    link: https://python.szayyani.com 
+  - text: Contacte
+    icon: mail
+    link: /contact.md  
+
+blog:
+  pageSize: 5
+  maxResults: 100
+  title: Actus du site
+  base: blog
+
+
+footer:
+  copyright: "&copy; Copyright Shahriar Zayyani {{ 2026 }}. All rights reserved."
+
+actions:
+  items:
+    - text: Copy page
+      action: copy-page-markdown
+      icon: copy
+    - text: Copy link
+      action: copy-page-link
+      icon: link
+    - type: separator
+    - text: View as Markdown
+      action: view-page-markdown
+      icon: markdown
+    - text: Print page
+      action: print-page
+      icon: brand-printer
+
+# Applied only during `retype build`
+lastUpdated:
+  date:
+    enabled: true
